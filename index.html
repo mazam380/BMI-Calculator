@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>BMI CALCULATOR</h1>
+
+        <div class="input-items">
+            <label for="weight"> Weight In (kg)</label>
+            <input id="weight" type="number"
+                placeholder="Enter your weight in kilograms">
+        </div>
+
+        <div class="input-items">
+            <label for="height"> Height In (M)</label>
+            <input id="height" step="0.01" type="number"
+                placeholder="Enter your height in meters">
+        </div>
+
+        <!-- Calculate Button -->
+        <button id="calcBtn" onclick="bmiHandler()">
+            Calculate BMI
+        </button>
+
+        <!-- Clear Button -->
+        <button id="clearBtn"
+            onclick="clearFields()"
+            style="display:none;">
+            Clear
+        </button>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+    <script src="apps.js"></script>
+</body>
+</html>
